@@ -1,0 +1,144 @@
+[[Sollya]]
+arch = "aarch64"
+git-tree-sha1 = "2dcfb8c8e12f0c606db0a6e06be0aeeff27f7b47"
+os = "macos"
+
+    [[Sollya.download]]
+    sha256 = "5fdc8154a4cfa34fb6f45394ee0e710bee582cb1fa66a949ebef0b1dca4c23e1"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.aarch64-apple-darwin.tar.gz"
+[[Sollya]]
+arch = "aarch64"
+git-tree-sha1 = "fdcc46c28c1ac99b9233caa1907f3d904f6dac27"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "78c88b620f93c69b7d802e7ecb5a875cc63511f45844e15997771b7ba4ad244c"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.aarch64-linux-gnu.tar.gz"
+[[Sollya]]
+arch = "aarch64"
+git-tree-sha1 = "5800424951abaa23062ab31b1544c6ae48e9d5ee"
+libc = "musl"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "d27a1cd14c05227c2d72dd5841d412b5b36d90e746fecae887219df61141c259"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.aarch64-linux-musl.tar.gz"
+[[Sollya]]
+arch = "aarch64"
+git-tree-sha1 = "f4279522d2253edca99e8872254a9060b972fa6e"
+os = "freebsd"
+
+    [[Sollya.download]]
+    sha256 = "cae69903473fe80cd1f3e27f073fafc45a34029043bd5b05e4672f7260969fbb"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.aarch64-unknown-freebsd.tar.gz"
+[[Sollya]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9fdaafe4af9626228878279fb09acdf3bbdc5b80"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "b1b165381e2b7cdbefdd66254224491c50505f4f14ed67b595fa66ac38b9bc22"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.armv6l-linux-gnueabihf.tar.gz"
+[[Sollya]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "4fc2bc04a35eaf58d3a51e962e833a0d6cb8adbe"
+libc = "musl"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "7697916f5bbeeb037db7af83c46428ab87fd3db6a910d6d586c54e3b8a87fbd3"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.armv6l-linux-musleabihf.tar.gz"
+[[Sollya]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "0c9d725ae6bf0ce29bb6a2cb8efe2c58a5cae449"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "b13ad33afc476e2b6b72c28d9d6c18c6504cc199423c1ef4958d94c282c443ba"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.armv7l-linux-gnueabihf.tar.gz"
+[[Sollya]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "6fb64d21c23726eeec38b8f039681e7f9e79c854"
+libc = "musl"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "0e06d5ed2c2bb2c493773d0640c68c3a6ab7ff49cea3ea9a1ff3003aab0b0352"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.armv7l-linux-musleabihf.tar.gz"
+[[Sollya]]
+arch = "i686"
+git-tree-sha1 = "5953f7033f53eac752e944c9406ec5066cb1be20"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "59a19257b369a22a400906c91fb0394c212547bf6fc56d3e38f5d0d5f708912d"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.i686-linux-gnu.tar.gz"
+[[Sollya]]
+arch = "i686"
+git-tree-sha1 = "50105e3c0bf60dbdae96870f3c0a9f1086217bb2"
+libc = "musl"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "295089789654a827e69a4ba253030b75eeebd8b0c14fe87a8146686fe7f73483"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.i686-linux-musl.tar.gz"
+[[Sollya]]
+arch = "powerpc64le"
+git-tree-sha1 = "d939b6941f7b45c54540b571e56a79d0ad20fd9a"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "3dc42130f26b1bfc692598d556ba87a86529d2cffd2b356c76db62cd52f5013a"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.powerpc64le-linux-gnu.tar.gz"
+[[Sollya]]
+arch = "riscv64"
+git-tree-sha1 = "e649dd2c897a2075b16474636abc5a0f6bb2d797"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "a8f8c2e78e434329302b5b1aaf1ce42eaea48dd9205613451a92beaf71273ed7"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.riscv64-linux-gnu.tar.gz"
+[[Sollya]]
+arch = "x86_64"
+git-tree-sha1 = "bc93a1a17e6f75d61d3e486ec565af13f3df31b1"
+os = "macos"
+
+    [[Sollya.download]]
+    sha256 = "2a76b3647a0460d7aa1aeedc171e2989ac3df081476a2855c009137bc9af2658"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.x86_64-apple-darwin.tar.gz"
+[[Sollya]]
+arch = "x86_64"
+git-tree-sha1 = "b7765036e0ed9cfa39fc91a9a4e009f1d8981a08"
+libc = "glibc"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "65a2c065e8842bbc8ec174ecfa7eb2bb6c2cab15759b6c878ce371f87eedd314"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.x86_64-linux-gnu.tar.gz"
+[[Sollya]]
+arch = "x86_64"
+git-tree-sha1 = "93bf830a598bd4c10bf6fa92b01c12e38e947a55"
+libc = "musl"
+os = "linux"
+
+    [[Sollya.download]]
+    sha256 = "ba580ad2c3837a6cee6279edb49ecc706bba72888b2cd75fcf09bb76c90c6218"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.x86_64-linux-musl.tar.gz"
+[[Sollya]]
+arch = "x86_64"
+git-tree-sha1 = "abbc9ed7598b969b58212d48702c99ed44c92ceb"
+os = "freebsd"
+
+    [[Sollya.download]]
+    sha256 = "7310296dfb74a7e5cbb3b26d4786989d91bc418dce8368a742d3330b838cf53a"
+    url = "https://github.com/JuliaBinaryWrappers/Sollya_jll.jl/releases/download/Sollya-v8.0.0+0/Sollya.v8.0.0.x86_64-unknown-freebsd.tar.gz"
